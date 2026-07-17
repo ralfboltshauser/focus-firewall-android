@@ -1,0 +1,15 @@
+.gradle/
+.idea/
+**/build/
+local.properties
+*.iml
+.env
+*.jks
+*.keystore
+keystore.properties
+*.apk
+*.aab
+
+# Local end-to-end tooling and generated emulator evidence.
+agent-device/
+artifacts/
