@@ -13,3 +13,5 @@ keystore.properties
 # Local end-to-end tooling and generated emulator evidence.
 agent-device/
 artifacts/
+docs/design-inspiration/
+docs/design-qa/
